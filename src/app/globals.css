@@ -1,0 +1,113 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Default Theme: Midnight Gold (Dark Mode) */
+  :root,
+  .theme-midnight-gold {
+    --background: 240 10% 4%; /* Darker blue-gray */
+    --foreground: 240 5% 95%;
+    --card: 240 10% 7%;
+    --card-foreground: 240 5% 95%;
+    --popover: 240 10% 2%;
+    --popover-foreground: 240 5% 95%;
+
+    --primary: 40 85% 55%; /* Gold */
+    --primary-foreground: 40 85% 10%;
+    
+    --secondary: 240 10% 12%;
+    --secondary-foreground: 240 5% 95%;
+
+    --muted: 240 10% 12%;
+    --muted-foreground: 240 5% 70%;
+    
+    --accent: 30 65% 65%; /* Copper */
+    --accent-foreground: 30 65% 10%;
+
+    --destructive: 0 63% 40%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 40 70% 30%;
+    --input: 240 10% 12%;
+    --ring: 40 85% 55%;
+    --radius: 0.5rem;
+
+    --chart-1: 40 85% 55%;
+    --chart-2: 30 65% 65%;
+    --chart-3: 40 80% 65%;
+    --chart-4: 40 75% 70%;
+    --chart-5: 40 85% 75%;
+    
+    --sidebar-background: 240 10% 4%;
+    --sidebar-foreground: 240 5% 95%;
+    --sidebar-primary: 40 85% 55%;
+    --sidebar-primary-foreground: 40 85% 10%;
+    --sidebar-accent: 40 85% 55%;
+    --sidebar-accent-foreground: 40 85% 10%;
+    --sidebar-border: 40 70% 30%;
+    --sidebar-ring: 40 85% 55%;
+  }
+
+  .theme-clair-mode {
+    --background: 0 0% 98%; /* Almost white */
+    --foreground: 240 10% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+
+    --primary: 40 85% 55%; /* Gold */
+    --primary-foreground: 40 85% 10%;
+
+    --secondary: 0 0% 94%;
+    --secondary-foreground: 240 10% 3.9%;
+
+    --muted: 0 0% 94%;
+    --muted-foreground: 240 3.8% 46.1%;
+    
+    --accent: 30 65% 50%; /* Copper */
+    --accent-foreground: 30 65% 98%;
+    
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    
+    --border: 40 50% 80%;
+    --input: 40 50% 92%;
+    --ring: 40 85% 55%;
+    --radius: 0.5rem;
+    
+    --chart-1: 40 85% 55%;
+    --chart-2: 30 65% 50%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 10% 3.9%;
+    --sidebar-primary: 40 85% 55%;
+    --sidebar-primary-foreground: 40 85% 10%;
+    --sidebar-accent: 40 85% 55%;
+    --sidebar-accent-foreground: 40 85% 10%;
+    --sidebar-border: 40 50% 80%;
+    --sidebar-ring: 40 85% 55%;
+  }
+
+  * {
+    @apply border-border;
+    transition: color 300ms ease-in-out, background-color 300ms ease-in-out;
+  }
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply bg-background text-foreground;
+    background-image: 
+      repeating-linear-gradient(0deg, hsl(var(--primary) / 0.03), hsl(var(--primary) / 0.03) 1px, transparent 1px, transparent 40px),
+      repeating-linear-gradient(90deg, hsl(var(--primary) / 0.03), hsl(var(--primary) / 0.03) 1px, transparent 1px, transparent 40px);
+  }
+}
+
+@layer utilities {
+  .break-inside-avoid {
+    break-inside: avoid;
+  }
+}

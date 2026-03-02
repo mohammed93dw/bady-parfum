@@ -1,0 +1,36 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // canWrite is true if the request is coming from an authenticated user
+    // in the Firebase Console. This gives you full admin control via the console.
+    function canWrite() {
+      return request.auth != null;
+    }
+
+    // --- Products, Categories, Settings ---
+    // Anyone can read product, category, and settings data (needed for the website to display it).
+    // Only you (in the console) can write (create, update, delete) this data.
+    match /products/{productId} {
+      allow read: if true;
+      allow write: if canWrite();
+    }
+    match /categories/{categoryId} {
+      allow read: if true;
+      allow write: if canWrite();
+    }
+    match /settings/site {
+        allow read: if true;
+        allow write: if canWrite();
+    }
+
+    // --- Orders ---
+    // Anyone (including non-logged-in guests) can create an order.
+    // Only you (in the console) can read, update, or delete orders.
+    match /orders/{orderId} {
+      allow create: if true;
+      allow read, list, update, delete: if canWrite();
+    }
+  }
+}

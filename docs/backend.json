@@ -1,0 +1,133 @@
+{
+    "entities": {
+      "Product": {
+        "title": "Product",
+        "description": "Represents a perfume product in the store.",
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "description": { "type": "string" },
+          "longDescription": { "type": "string" },
+          "fragranceType": { "type": "string" },
+          "gender": { "type": "string", "enum": ["Men", "Women", "Unisex"] },
+          "sizes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "size": { "type": "number" },
+                "price": { "type": "number" },
+                "originalPrice": { "type": "number" }
+              },
+              "required": ["size", "price"]
+            }
+          },
+          "notes": {
+            "type": "object",
+            "properties": {
+              "top": { "type": "string" },
+              "heart": { "type": "string" },
+              "base": { "type": "string" }
+            },
+             "required": ["top", "heart", "base"]
+          },
+          "longevity": { "type": "number" },
+          "sillage": { "type": "number" },
+          "popularityScore": { "type": "number" },
+          "isTrending": { "type": "boolean" },
+          "rating": { "type": "number" },
+          "reviewCount": { "type": "number" },
+          "promotion": { "type": "string" }
+        },
+        "required": ["name", "description", "longDescription", "fragranceType", "gender", "sizes", "notes", "longevity", "sillage", "popularityScore", "isTrending", "rating", "reviewCount"]
+      },
+      "Order": {
+        "title": "Order",
+        "description": "Represents a customer's order.",
+        "type": "object",
+        "properties": {
+            "userId": {"type": "string"},
+            "fullName": {"type": "string"},
+            "whatsappNumber": {"type": "string"},
+            "address": {"type": "string"},
+            "city": {"type": "string"},
+            "country": {"type": "string"},
+            "postalCode": {"type": "string"},
+            "items": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "productId": {"type": "string"},
+                        "productName": {"type": "string"},
+                        "size": {"type": "number"},
+                        "quantity": {"type": "number"},
+                        "price": {"type": "number"}
+                    }
+                }
+            },
+            "subtotal": {"type": "number"},
+            "total": {"type": "number"},
+            "status": {"type": "string", "enum": ["Processing", "Shipped", "Delivered", "Cancelled"]},
+            "createdAt": {"type": "string", "format": "date-time"}
+        },
+        "required": ["userId", "fullName", "items", "total", "status", "createdAt"]
+      },
+      "Category": {
+        "title": "Category",
+        "description": "Represents a product category, like 'Floral' or 'Woody'.",
+        "type": "object",
+        "properties": {
+          "name": { "type": "string", "description": "The name of the category." },
+          "description": { "type": "string", "description": "A short description of the category." }
+        },
+        "required": ["name"]
+      },
+      "SiteSettings": {
+          "title": "Site Settings",
+          "description": "Stores global settings for the website.",
+          "type": "object",
+          "properties": {
+              "primaryColor": {"type": "string"},
+              "sizeFilters": {
+                "type": "array",
+                "items": {"type": "number"},
+                "description": "Available product size filters in milliliters."
+              },
+              "whatsappNumber": {
+                "type": "string",
+                "description": "The business's WhatsApp number for the contact button."
+              },
+              "facebookUrl": {
+                "type": "string",
+                "format": "uri",
+                "description": "URL for the business's Facebook page."
+              },
+              "instagramUrl": {
+                "type": "string",
+                "format": "uri",
+                "description": "URL for the business's Instagram page."
+              }
+          }
+      }
+    },
+    "firestore": {
+      "/products/{productId}": {
+        "schema": { "$ref": "#/entities/Product" },
+        "description": "Collection of all available perfume products."
+      },
+      "/orders/{orderId}": {
+        "schema": { "$ref": "#/entities/Order" },
+        "description": "Collection of all customer orders."
+      },
+      "/categories/{categoryId}": {
+        "schema": { "$ref": "#/entities/Category" },
+        "description": "Collection of all product categories."
+      },
+      "/settings/site": {
+          "schema": { "$ref": "#/entities/SiteSettings" },
+          "description": "A single document to hold site-wide settings."
+      }
+    }
+  }
+  

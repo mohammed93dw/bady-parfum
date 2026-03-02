@@ -1,0 +1,200 @@
+
+{
+  "header": {
+    "shop": "Shop",
+    "newArrivals": "New Arrivals",
+    "support": "Support",
+    "searchPlaceholder": "Search...",
+    "shoppingCart": "Shopping Cart",
+    "toggleMenu": "Toggle Menu",
+    "changeLanguage": "Change language",
+    "promoBanner": "Special offer: free delivery from 399dh"
+  },
+  "footer": {
+    "slogan": "Experience more. Pay less. Live luxury your way.",
+    "transmit": "Transmit",
+    "allScents": "All Scents",
+    "newDrops": "New Drops",
+    "topRated": "Top-Rated",
+    "protocol": "Protocol",
+    "ourData": "Our Data",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "social": "Social",
+    "copyright": "© {year} Bady Parfum. All rights reserved."
+  },
+  "home": {
+    "heroHeadline": "Authentic perfumes, repackaged for you.",
+    "heroSubtext": "Experience more. Pay less. Live luxury your way.",
+    "discoverOurTreasures": "Discover our Treasures",
+    "newPacksTitle": "Discover Our New Value Packs",
+    "newPacksSubtext": "Get the best value with our curated perfume packs. Perfect for exploring new scents.",
+    "packForHer": "Femme",
+    "packForHim": "Homme"
+  },
+  "productFilters": {
+    "fragranceType": "Fragrance Type",
+    "gender": "Gender",
+    "size": "Size (ml)",
+    "clearFilters": "Clear Filters"
+  },
+  "productGrid": {
+    "noResults": "No products match your criteria."
+  },
+  "productDetails": {
+    "size": "Size",
+    "addToCart": "Add to Cart",
+    "buyNow": "Buy Now",
+    "reviews": "Reviews",
+    "fullBottle": "Full Bottle",
+    "techStats": {
+      "top": "Top",
+      "heart": "Heart",
+      "base": "Base",
+      "longevity": "Longevity",
+      "sillage": "Sillage"
+    },
+    "addedToCartTitle": "Added to Cart",
+    "addedToCartDescription": "has been added to your cart."
+  },
+  "cart": {
+    "title": "Cart",
+    "quantity": "Qty: {quantity}",
+    "summary": "Order Summary",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "shippingValue": "FREE",
+    "taxes": "Taxes",
+    "total": "Grand Total",
+    "checkout": "Checkout",
+    "empty": "Cart is empty.",
+    "removeItem": "Remove item",
+    "packAdded": "The pack has been added to your cart."
+  },
+  "checkout": {
+    "title": "Checkout",
+    "shippingInfo": "Delivery Information",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "e.g. John Doe",
+    "whatsappNumber": "WhatsApp Number",
+    "whatsappNumberPlaceholder": "e.g. +1 234 567 890",
+    "address": "Address",
+    "addressPlaceholder": "e.g. 123 Neon Alley",
+    "city": "City",
+    "cityPlaceholder": "e.g. Night City",
+    "country": "Country",
+    "countryPlaceholder": "e.g. Morocco",
+    "postalCode": "Postal Code",
+    "postalCodePlaceholder": "e.g. 90210",
+    "placeOrder": "Place Order",
+    "orderSuccessTitle": "Order Received!",
+    "orderSuccessDescription": "We will contact you shortly on WhatsApp to confirm your order and payment.",
+    "validation": {
+      "required": "This field is required"
+    }
+  },
+  "support": {
+    "title": "Support",
+    "intro": "Have questions? Need assistance with an order? Our support team is available 24/7.",
+    "whatsappPrompt": "For immediate assistance, connect with us directly via WhatsApp. Click the icon to start a conversation.",
+    "whatsappSr": "Chat on WhatsApp"
+  },
+  "languageSwitcher": {
+    "en": "English",
+    "fr": "Français",
+    "ar": "العربية"
+  },
+  "perfumes": {
+    "fragranceTypes": {
+      "Amber": "Amber",
+      "Spicy": "Spicy",
+      "Woody": "Woody",
+      "Gourmand": "Gourmand",
+      "Floral": "Floral",
+      "Aquatic": "Aquatic",
+      "Aromatic": "Aromatic"
+    },
+    "genders": {
+      "Women": "Women",
+      "Men": "Men",
+      "Unisex": "Unisex"
+    }
+  },
+  "products": {
+    "red-tobacco": {
+      "name": "Red Tobacco",
+      "description": "A potent and fiery blend of Cuban tobacco and spices.",
+      "longDescription": "An incredibly potent and sexy fragrance that blends Cuban tobacco and spices. A true heat wave."
+    },
+    "azzaro-tmw": {
+      "name": "Azzaro The Most Wanted",
+      "description": "An intense and charismatic fragrance for the modern man.",
+      "longDescription": "For the man who dares, who gambles, who is always ready for a new challenge. A fiery and intense scent."
+    },
+    "prada-paradox": {
+      "name": "Prada Paradoxe",
+      "description": "A floral ambery fragrance that embraces the paradoxes of iconic ingredients.",
+      "longDescription": "This feminine floral fragrance is an invitation to explore and express the paradoxical multi-dimensions of women."
+    },
+    "swy-intensely": {
+      "name": "Stronger With You Intensely",
+      "description": "An ambery woody fragrance based on a warm vanilla heart and an audacious ambery wood accord.",
+      "longDescription": "Reflecting the personality of today's young man in search of an intense fragrance that lights up his profound love story."
+    },
+    "swy-absolutely": {
+      "name": "Stronger With You Absolutely",
+      "description": "An addictive rum accord, while lavender, sustainably sourced in France, is irresistibly enhanced with liquorous and fruity facets.",
+      "longDescription": "The absolute sensuality. A refined and masculine fragrance, boosted by an addictive new rum accord."
+    },
+    "le-male-le-parfum": {
+      "name": "Le Male Le Parfum",
+      "description": "The intense eau de parfum takes leadership of the Le Male range with style and strength.",
+      "longDescription": "Drawing on the potency of cardamom and freshness of lavender, with a vanilla heart. An ode to the leader."
+    },
+    "valentino-donna": {
+      "name": "Valentino Donna",
+      "description": "A timeless floriental fragrance, a hint of Italian elegance.",
+      "longDescription": "A classic scent built around noble and subtle ingredients. Rose essence, generously blended with notes of bergamot and iris Pallida."
+    },
+    "la-belle": {
+      "name": "La Belle",
+      "description": "An addictive, luminous trail for an attractive and ultra-feminine woman.",
+      "longDescription": "The result of the fusion of addictive vanilla pod, fresh bergamot and stunning pear."
+    },
+    "divine": {
+      "name": "Gaultier Divine",
+      "description": "An extraordinary Gaultier goddess, free from all convention.",
+      "longDescription": "A spectacular floral marine fragrance. The majestic Gaultier lily unfolds its voluptuousness, while an airy meringue brings a delicious sweetness."
+    },
+    "le-male-elixir": {
+      "name": "Le Male Elixir",
+      "description": "This intense fragrance ignites the senses, leaving a sensual trail of obsession.",
+      "longDescription": "A burning elixir. On his torso, a torrent of gold. This intense fragrance sets the senses ablaze with its aromatic, minty freshness and a dash of dashing lavender."
+    },
+    "mancera-fr": {
+      "name": "Mancera French Riviera",
+      "description": "The memory of a summer in the French Riviera.",
+      "longDescription": "A fresh and invigorating scent that evokes the sun, the sea and the chic lifestyle of the Côte d'Azur."
+    },
+    "arabians-tonka": {
+      "name": "Arabians Tonka",
+      "description": "A fine blend of spiced volutes, bewitching Roses, Tonka Bean and Bergamot reveal an animal temperament of Oud, Amber and Musk.",
+      "longDescription": "An audacious, racy and fiery fragrance, with an almost feminine look. One of the best-sellers of the Montale private collection."
+    },
+    "scandal": {
+      "name": "Scandal Pour Homme",
+      "description": "The new woody oriental fragrance for men by Jean Paul Gaultier.",
+      "longDescription": "With muscled elegance and boxing gloves on, the new SCANDAL POUR HOMME by Jean Paul Gaultier makes a spectacular, hard-hitting entrance with a woody oriental eau de toilette."
+    },
+    "paradise-garden": {
+      "name": "Le Beau Paradise Garden",
+      "description": "A heavenly and passionate fragrance from Gaultier's garden.",
+      "longDescription": "Entrez dans le jardin de Gaultier, un paradis de tentation et d'attraction. Un parfum aquatique vert boisé aux notes de noix de coco salée, de figue verte et de bois de santal."
+    },
+    "valentino-uomo": {
+      "name": "Valentino Uomo",
+      "description": "A profoundly Italian blend, this fragrance is for the man who lives with elegance and casualty.",
+      "longDescription": "A fragrance full of history. A deep, smooth and leathery fragrance that reveals its timeless elegance."
+    }
+  }
+}
